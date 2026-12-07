@@ -37,7 +37,7 @@
     <rest-assured.version>7.0.0</rest-assured.version>
     <commons-codec.version>1.23.0</commons-codec.version>
     <testcontainers.version>2.0.5</testcontainers.version>
-    <dagger.version>2.60.1</dagger.version>
+    <dagger.version>2.61</dagger.version>
     <errorprone.version>2.53.0</errorprone.version>
     <commons-lang3.version>3.22.0</commons-lang3.version>
     <postgresql.version>42.7.15</postgresql.version>
@@ -54,7 +54,7 @@
     <jte.version>3.2.5</jte.version>
     <commons-dbutils.version>1.8.1</commons-dbutils.version>
     <flyway.version>13.13.0</flyway.version>
-    <playwright.version>1.65.1</playwright.version>
+    <playwright.version>1.65.2</playwright.version>
     <hibernate-validator.version>9.2.0.Final</hibernate-validator.version>
     <jakarta.validation-api.version>3.1.1</jakarta.validation-api.version>
     <jakarta.annotation-api.version>3.0.0</jakarta.annotation-api.version>
@@ -65,7 +65,7 @@
     <vertx-maven-plugin.version>2.2.1</vertx-maven-plugin.version>
     <maven-plugin-plugin.version>3.13.0</maven-plugin-plugin.version>
     <maven-site-plugin.version>3.22.0</maven-site-plugin.version>
-    <exec-maven-plugin.version>3.7.0</exec-maven-plugin.version>
+    <exec-maven-plugin.version>3.8.0</exec-maven-plugin.version>
     <maven-surefire-plugin.version>3.6.1</maven-surefire-plugin.version>
     <maven-failsafe-plugin.version>3.6.1</maven-failsafe-plugin.version>
     <maven-compiler-plugin.version>3.16.0</maven-compiler-plugin.version>
@@ -81,9 +81,9 @@
     <maven-release-plugin.version>3.3.1</maven-release-plugin.version>
     <maven-enforcer-plugin.version>3.7.0</maven-enforcer-plugin.version>
     <maven-surefire-report-plugin.version>3.6.1</maven-surefire-report-plugin.version>
-    <flatten-maven-plugin.version>1.10.0</flatten-maven-plugin.version>
+    <flatten-maven-plugin.version>1.10.1</flatten-maven-plugin.version>
     <spotless.version>3.12.0</spotless.version>
-    <build-helper-maven-plugin.version>3.8.0</build-helper-maven-plugin.version>
+    <build-helper-maven-plugin.version>3.9.0</build-helper-maven-plugin.version>
     <byte-buddy.version>1.18.17</byte-buddy.version>
     <google-java-format.version>2.0.0</google-java-format.version>
     <maven-jxr-plugin.version>3.6.0</maven-jxr-plugin.version>
