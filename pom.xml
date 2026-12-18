@@ -38,7 +38,7 @@
     <commons-codec.version>1.23.0</commons-codec.version>
     <testcontainers.version>2.0.5</testcontainers.version>
     <dagger.version>2.61</dagger.version>
-    <errorprone.version>2.53.0</errorprone.version>
+    <errorprone.version>2.54.0</errorprone.version>
     <commons-lang3.version>3.22.0</commons-lang3.version>
     <postgresql.version>42.7.15</postgresql.version>
     <jooq.version>3.21.10</jooq.version>
